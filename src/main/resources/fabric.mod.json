@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "lithium",
+	"version": "${version}",
+	"name": "Lithium",
+	"description": "Lithium Render 1.21.11",
+	"authors": [
+		"SuckS1de"
+	],
+	"contact": {
+		"homepage": "https://suckworld.fun/",
+		"sources": "https://github.com/SuckS1de/Lithium-Renderer-1.21.11/"
+	},
+	"license": "MIT",
+	"icon": "assets/lithium/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"wtf.lithium.Lithium"
+		]
+	},
+	"mixins": [
+		"lithium.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,19 @@
+{
+    "vertex": "xentrix:saturation_vertex",
+    "fragment": "xentrix:saturation_fragment",
+    "samplers": [
+        {
+            "name": "Sampler0"
+        }
+    ],
+    "uniforms": [
+        {
+            "name": "SaturationData",
+            "type": "float",
+            "count": 1,
+            "values": [
+                1.0
+            ]
+        }
+    ]
+}
